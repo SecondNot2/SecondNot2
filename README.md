@@ -9,12 +9,10 @@
   <a href="https://x.com/Second_not202"><img src="https://img.shields.io/badge/X-@Second__not202-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
   <a href="https://msxinvoice.vn"><img src="https://img.shields.io/badge/Flagship-MSX_Invoice-1a7f37?style=flat-square&logo=vercel&logoColor=white" alt="MSX Invoice"/></a>
   <a href="https://msxtech.vn/en"><img src="https://img.shields.io/badge/Company-MSX_Tech-1f2937?style=flat-square" alt="MSX Tech"/></a>
-  <img src="https://komarev.com/ghpvc/?username=SecondNot2&style=flat-square&color=2ea44f&label=PROFILE+VIEWS" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=SecondNot2&style=flat-square&color=2ea44f&label=VIEWS" alt="Profile Views"/>
 </p>
 
 <br/>
-
-### System Architecture & Live Products
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/ecosystem-dark.svg">
@@ -37,8 +35,6 @@
 
 <br/>
 
-### Tech Stack & Engineering Depth
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,rust,react,nextjs,tailwind,nodejs,postgres,supabase,sqlite,redis,tauri,docker,git,vercel,githubactions,vscode&perline=9&theme=dark">
@@ -47,15 +43,15 @@
   </picture>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-  <img alt="Engineering Depth & Production Stack" src="./assets/stack-light.svg" width="100%">
-</picture>
-
 <br/>
 
-### Contribution Streak & Certifications
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SecondNot2/SecondNot2/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SecondNot2/SecondNot2/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/SecondNot2/SecondNot2/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
+</p>
 
 <p align="center">
   <picture>

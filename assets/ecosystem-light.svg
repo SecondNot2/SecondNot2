@@ -1,83 +1,127 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="398" viewBox="0 0 920 398" fill="none">
-  <rect x="0.5" y="0.5" width="919" height="397" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="396" viewBox="0 0 920 396" fill="none">
+  <style>
+    @keyframes busFlow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 16; } }
+    @keyframes liveBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .bus { animation: busFlow 1.4s linear infinite; }
+    .live-dot { animation: liveBlink 1.8s ease-in-out infinite; }
+  </style>
 
-  <!-- Header -->
-  <text x="24" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#57606a" letter-spacing="0.06em">SYSTEM ARCHITECTURE MAP · MSX PRODUCT ECOSYSTEM</text>
-  <text x="896" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#1a7f37">● ALL LIVE IN PRODUCTION</text>
+  <rect x="0.5" y="0.5" width="919" height="395" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+
+  <text x="24" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#57606a" letter-spacing="0.06em">SYSTEM ARCHITECTURE · MSX PRODUCT ECOSYSTEM</text>
+  <circle cx="752" cy="24" r="3.5" fill="#1a7f37" class="live-dot"/>
+  <text x="896" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#1a7f37">LIVE IN PRODUCTION</text>
   <line x1="0" y1="40" x2="920" y2="40" stroke="#d0d7de" stroke-width="1"/>
 
-  <!-- Layer 1 Label -->
   <text x="24" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" fill="#57606a" letter-spacing="0.06em">LAYER 01 · COMMERCIAL B2B SAAS &amp; AI PRODUCTS</text>
   
-  <rect x="24" y="64" width="206" height="92" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-  <rect x="36" y="76" width="3" height="28" rx="1.5" fill="#1a7f37"/>
-  <text x="46" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">MSX Invoice</text>
-  <text x="46" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#1a7f37" letter-spacing="0.05em">FLAGSHIP</text>
-  <text x="36" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#24292f">Local-First E-Invoice &amp; Tax AI</text>
-  <text x="36" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">Tauri · Python · DPAPI · VietQR</text>
-  <rect x="246" y="64" width="206" height="92" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-  <rect x="258" y="76" width="3" height="28" rx="1.5" fill="#0969da"/>
-  <text x="268" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">MSX Payroll</text>
-  <text x="268" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#0969da" letter-spacing="0.05em">B2B SAAS</text>
-  <text x="258" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#24292f">Multi-Tenant HR &amp; Payroll Engine</text>
-  <text x="258" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">Next.js 16 · RLS · 2.5k Tests</text>
-  <rect x="468" y="64" width="206" height="92" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-  <rect x="480" y="76" width="3" height="28" rx="1.5" fill="#9a6700"/>
-  <text x="490" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">Vèo Studio</text>
-  <text x="490" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#9a6700" letter-spacing="0.05em">DESKTOP AI</text>
-  <text x="480" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#24292f">Auto Short-Form Video Pipeline</text>
-  <text x="480" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">Tauri 2 · Rust · FFmpeg · ONNX</text>
-  <rect x="690" y="64" width="206" height="92" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-  <rect x="702" y="76" width="3" height="28" rx="1.5" fill="#0e7490"/>
-  <text x="712" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">MSX Omni</text>
-  <text x="712" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#0e7490" letter-spacing="0.05em">OMNICHANNEL</text>
-  <text x="702" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#24292f">AI Inbox &amp; No-Code Comment Bot</text>
-  <text x="702" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">Drizzle · pgvector · BullMQ</text>
+  <rect x="24" y="64" width="206" height="90" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="36" y="76" width="3" height="26" rx="1.5" fill="#1a7f37"/>
+  <text x="46" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">MSX Invoice</text>
+  <text x="46" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#1a7f37" letter-spacing="0.05em">FLAGSHIP</text>
+  <text x="36" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#24292f">Local-First E-Invoice &amp; Tax AI</text>
+  <text x="36" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">Tauri · Python · DPAPI · VietQR</text>
+  <rect x="246" y="64" width="206" height="90" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="258" y="76" width="3" height="26" rx="1.5" fill="#0969da"/>
+  <text x="268" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">MSX Payroll</text>
+  <text x="268" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#0969da" letter-spacing="0.05em">B2B SAAS</text>
+  <text x="258" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#24292f">Multi-Tenant HR &amp; Payroll Engine</text>
+  <text x="258" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">Next.js 16 · RLS · 2.5k Tests</text>
+  <rect x="468" y="64" width="206" height="90" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="480" y="76" width="3" height="26" rx="1.5" fill="#9a6700"/>
+  <text x="490" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">Vèo Studio</text>
+  <text x="490" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#9a6700" letter-spacing="0.05em">DESKTOP AI</text>
+  <text x="480" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#24292f">Auto Short-Form Video Pipeline</text>
+  <text x="480" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">Tauri 2 · Rust · FFmpeg · ONNX</text>
+  <rect x="690" y="64" width="206" height="90" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="702" y="76" width="3" height="26" rx="1.5" fill="#0e7490"/>
+  <text x="712" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">MSX Omni</text>
+  <text x="712" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#0e7490" letter-spacing="0.05em">OMNICHANNEL</text>
+  <text x="702" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#24292f">AI Inbox &amp; No-Code Comment Bot</text>
+  <text x="702" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">Drizzle · pgvector · BullMQ</text>
 
-  <!-- Layer 2 Label -->
   <text x="24" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" fill="#57606a" letter-spacing="0.06em">LAYER 02 · ENTERPRISE PLATFORMS, SECURITY &amp; OPEN SOURCE</text>
   
-  <rect x="24" y="204" width="206" height="92" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-  <rect x="36" y="216" width="3" height="28" rx="1.5" fill="#0969da"/>
-  <text x="46" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">MSX Academy</text>
-  <text x="46" y="243" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#0969da" letter-spacing="0.05em">WHITE-LABEL</text>
-  <text x="36" y="264" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#24292f">LMS Core (MSX &amp; MindMirror)</text>
-  <text x="36" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">Next.js 16 · RLS · Anti-Cheat</text>
-  <rect x="246" y="204" width="206" height="92" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-  <rect x="258" y="216" width="3" height="28" rx="1.5" fill="#1a7f37"/>
-  <text x="268" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">MSX Helpdesk OS</text>
-  <text x="268" y="243" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#1a7f37" letter-spacing="0.05em">AI-NATIVE</text>
-  <text x="258" y="264" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#24292f">Ops Hub + Custom MCP Server</text>
-  <text x="258" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">OAuth MCP · 18+ Cron Jobs</text>
-  <rect x="468" y="204" width="206" height="92" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-  <rect x="480" y="216" width="3" height="28" rx="1.5" fill="#9a6700"/>
-  <text x="490" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">MSX Vault</text>
-  <text x="490" y="243" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#9a6700" letter-spacing="0.05em">ZERO-KNOWLEDGE</text>
-  <text x="480" y="264" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#24292f">Client-Side E2EE Password Vault</text>
-  <text x="480" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">AES-GCM-256 · RSA-3072 · PBKDF2</text>
-  <rect x="690" y="204" width="206" height="92" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-  <rect x="702" y="216" width="3" height="28" rx="1.5" fill="#0e7490"/>
-  <text x="712" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">QLVĐ &amp; NungDic</text>
-  <text x="712" y="243" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#0e7490" letter-spacing="0.05em">OPS &amp; OSS</text>
-  <text x="702" y="264" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#24292f">POS Proxy + Open-Source AI Dict</text>
-  <text x="702" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">Pancake POS · Gemini AI · React</text>
+  <rect x="24" y="204" width="206" height="90" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="36" y="216" width="3" height="26" rx="1.5" fill="#0969da"/>
+  <text x="46" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">MSX Academy</text>
+  <text x="46" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#0969da" letter-spacing="0.05em">WHITE-LABEL</text>
+  <text x="36" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#24292f">LMS Core (MSX &amp; MindMirror)</text>
+  <text x="36" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">Next.js 16 · RLS · Anti-Cheat</text>
+  <rect x="246" y="204" width="206" height="90" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="258" y="216" width="3" height="26" rx="1.5" fill="#1a7f37"/>
+  <text x="268" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">MSX Helpdesk OS</text>
+  <text x="268" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#1a7f37" letter-spacing="0.05em">AI-NATIVE</text>
+  <text x="258" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#24292f">Ops Hub + Custom MCP Server</text>
+  <text x="258" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">OAuth MCP · 18+ Cron Jobs</text>
+  <rect x="468" y="204" width="206" height="90" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="480" y="216" width="3" height="26" rx="1.5" fill="#9a6700"/>
+  <text x="490" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">MSX Vault</text>
+  <text x="490" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#9a6700" letter-spacing="0.05em">ZERO-KNOWLEDGE</text>
+  <text x="480" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#24292f">Client-Side E2EE Password Vault</text>
+  <text x="480" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">AES-GCM-256 · RSA-3072 · PBKDF2</text>
+  <rect x="690" y="204" width="206" height="90" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="702" y="216" width="3" height="26" rx="1.5" fill="#0e7490"/>
+  <text x="712" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">QLVĐ &amp; NungDic</text>
+  <text x="712" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#0e7490" letter-spacing="0.05em">OPS &amp; OSS</text>
+  <text x="702" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#24292f">POS Proxy + Open-Source AI Dict</text>
+  <text x="702" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#57606a">Pancake POS · Gemini AI · React</text>
 
   
-  <line x1="127" y1="156" x2="127" y2="178" stroke="#c2cbd4" stroke-width="1.2" stroke-dasharray="3 3"/>
-  <line x1="127" y1="296" x2="127" y2="322" stroke="#c2cbd4" stroke-width="1.2" stroke-dasharray="3 3"/>
-  <circle cx="127" cy="322" r="2.5" fill="#1a7f37"/>
-  <line x1="349" y1="156" x2="349" y2="178" stroke="#c2cbd4" stroke-width="1.2" stroke-dasharray="3 3"/>
-  <line x1="349" y1="296" x2="349" y2="322" stroke="#c2cbd4" stroke-width="1.2" stroke-dasharray="3 3"/>
-  <circle cx="349" cy="322" r="2.5" fill="#1a7f37"/>
-  <line x1="571" y1="156" x2="571" y2="178" stroke="#c2cbd4" stroke-width="1.2" stroke-dasharray="3 3"/>
-  <line x1="571" y1="296" x2="571" y2="322" stroke="#c2cbd4" stroke-width="1.2" stroke-dasharray="3 3"/>
-  <circle cx="571" cy="322" r="2.5" fill="#1a7f37"/>
-  <line x1="793" y1="156" x2="793" y2="178" stroke="#c2cbd4" stroke-width="1.2" stroke-dasharray="3 3"/>
-  <line x1="793" y1="296" x2="793" y2="322" stroke="#c2cbd4" stroke-width="1.2" stroke-dasharray="3 3"/>
-  <circle cx="793" cy="322" r="2.5" fill="#1a7f37"/>
+  <line x1="127" y1="154" x2="127" y2="178" stroke="#c2cbd4" stroke-width="1.4" stroke-dasharray="4 4" class="bus"/>
+  <line x1="127" y1="294" x2="127" y2="322" stroke="#c2cbd4" stroke-width="1.4" stroke-dasharray="4 4" class="bus"/>
+  <circle cx="127" cy="322" r="2.6" fill="#1a7f37"/>
+  <circle r="3" fill="#1a7f37">
+    <animate attributeName="cy" values="322;294" dur="2.2s" begin="0s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="127;127" dur="2.2s" begin="0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.2s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="2.5" fill="#1a7f37">
+    <animate attributeName="cy" values="178;154" dur="2.2s" begin="0s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="127;127" dur="2.2s" begin="0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.2s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <line x1="349" y1="154" x2="349" y2="178" stroke="#c2cbd4" stroke-width="1.4" stroke-dasharray="4 4" class="bus"/>
+  <line x1="349" y1="294" x2="349" y2="322" stroke="#c2cbd4" stroke-width="1.4" stroke-dasharray="4 4" class="bus"/>
+  <circle cx="349" cy="322" r="2.6" fill="#0969da"/>
+  <circle r="3" fill="#0969da">
+    <animate attributeName="cy" values="322;294" dur="2.5s" begin="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="349;349" dur="2.5s" begin="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.5s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="2.5" fill="#0969da">
+    <animate attributeName="cy" values="178;154" dur="2.5s" begin="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="349;349" dur="2.5s" begin="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.5s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+  <line x1="571" y1="154" x2="571" y2="178" stroke="#c2cbd4" stroke-width="1.4" stroke-dasharray="4 4" class="bus"/>
+  <line x1="571" y1="294" x2="571" y2="322" stroke="#c2cbd4" stroke-width="1.4" stroke-dasharray="4 4" class="bus"/>
+  <circle cx="571" cy="322" r="2.6" fill="#9a6700"/>
+  <circle r="3" fill="#9a6700">
+    <animate attributeName="cy" values="322;294" dur="2.1s" begin="0.8s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="571;571" dur="2.1s" begin="0.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.1s" begin="0.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="2.5" fill="#9a6700">
+    <animate attributeName="cy" values="178;154" dur="2.1s" begin="0.8s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="571;571" dur="2.1s" begin="0.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.1s" begin="0.8s" repeatCount="indefinite"/>
+  </circle>
+  <line x1="793" y1="154" x2="793" y2="178" stroke="#c2cbd4" stroke-width="1.4" stroke-dasharray="4 4" class="bus"/>
+  <line x1="793" y1="294" x2="793" y2="322" stroke="#c2cbd4" stroke-width="1.4" stroke-dasharray="4 4" class="bus"/>
+  <circle cx="793" cy="322" r="2.6" fill="#0e7490"/>
+  <circle r="3" fill="#0e7490">
+    <animate attributeName="cy" values="322;294" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="793;793" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="2.5" fill="#0e7490">
+    <animate attributeName="cy" values="178;154" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="793;793" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+  </circle>
 
-  <!-- Layer 3 Shared Core Foundation -->
-  <rect x="24" y="324" width="872" height="54" rx="8" fill="#eef2f6" stroke="rgba(26,127,55,0.32)"/>
-  <text x="40" y="345" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1a7f37" letter-spacing="0.06em">SHARED CORE FOUNDATION</text>
-  <text x="40" y="365" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#24292f">TypeScript · Rust (Tauri 2) · Python  │  PostgreSQL + RLS + pgvector  │  Redis · BullMQ · uWebSockets  │  VietQR/SePay Billing  │  Custom MCP &amp; AI Agents</text>
+  <rect x="24" y="322" width="872" height="54" rx="8" fill="#eef2f6" stroke="rgba(26,127,55,0.35)"/>
+  <text x="40" y="343" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1a7f37" letter-spacing="0.06em">SHARED CORE FOUNDATION</text>
+  <text x="40" y="363" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#24292f">TypeScript · Rust (Tauri 2) · Python  │  PostgreSQL + RLS + pgvector  │  Redis · BullMQ · uWebSockets  │  VietQR/SePay Billing  │  Custom MCP &amp; AI Agents</text>
 </svg>
